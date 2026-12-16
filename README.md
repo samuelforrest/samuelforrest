@@ -10,6 +10,6 @@ Soft Skills: Agile working methodologies, clear communication, risk management i
 
 Outside of work, I enjoy running and learning new things. I live in Altrincham, Manchester but grew up in Richmond, London.
 
-[github.com/samuelforrest](github.com/samuelforrest)
+[github.com/samuelforrest](https://github.com/samuelforrest)
 
-[linkedin.com/in/samueljforrest](linkedin.com/in/samueljforrest)
+[linkedin.com/in/samueljforrest](https://linkedin.com/in/samueljforrest)
